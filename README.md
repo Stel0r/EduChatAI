@@ -46,7 +46,7 @@ source env/bin/activate  # Linux/macOS
 env\Scripts\activate  # Windows
 
 # Instalar dependencias de Python
-pip install -r requirements.txt
+pip install fastapi uvicorn[standard] ollama langchain langchain-ollama
 ```
 
 #### Dependencias principales del Backend:
@@ -59,12 +59,9 @@ langchain-ollama
 ### Configuración de Ollama
 
 ```bash
-# Descargar un modelo (ejemplo: Mistral)
-ollama pull mistral
 
-# O usar otro modelo disponible
-ollama pull llama2
-ollama pull neural-chat
+ollama pull gemma3
+ollama pull embeddinggemma
 ```
 
 Para verificar los modelos instalados:
@@ -121,8 +118,7 @@ educhat-ai/
 ├── components/
 │   ├── Sidebar.tsx           # Barra lateral de navegación
 │   ├── SubjectSelector.tsx   # Selector de asignaturas
-│   ├── TextChat.tsx          # Chat por texto
-│   └── VoiceChat.tsx         # Chat por voz
+│   └── TextChat.tsx          # Chat por texto
 ├── services/
 │   └── ChatService.tsx       # Servicio de comunicación con backend
 ├── App.tsx                   # Componente principal
