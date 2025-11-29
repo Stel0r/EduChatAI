@@ -158,8 +158,6 @@ Content-Type: application/json
 
 ✅ **Chat Interactivo**: Conversaciones bidireccionales en tiempo real
 
-✅ **Reconocimiento de Voz**: Uso de Web Speech API para entrada por voz
-
 ✅ **Múltiples Asignaturas**: Matemáticas, Física, Química, Programación, etc.
 
 ✅ **Respuestas Contextuales**: El modelo se adapta al contexto educativo
