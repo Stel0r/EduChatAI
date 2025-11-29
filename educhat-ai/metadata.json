@@ -1,0 +1,7 @@
+{
+  "name": "EduChat AI",
+  "description": "Un asistente de aprendizaje impulsado por IA, diseñado para ayudar a los usuarios a explorar una amplia gama de materias a través de conversaciones interactivas de texto y voz. ¡Elige un tema y comienza a aprender!",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
